@@ -19,7 +19,7 @@ Both classes implement `Psr\Clock\ClockInterface` and are under the `G\Clock` na
 
 ### SystemClock
 
-Returns the current system time as a `DateTimeImmutable`. Accepts an optional `DateTimeZone`; defaults to `date_default_timezone_get()`.
+Returns the current system time as a `DateTimeImmutable`. Accepts an optional `DateTimeZone`; defaults to `date_default_timezone_get()`, read once when the clock is created: a later `date_default_timezone_set()` has no effect on it.
 
 ```php
 use G\Clock\SystemClock;
